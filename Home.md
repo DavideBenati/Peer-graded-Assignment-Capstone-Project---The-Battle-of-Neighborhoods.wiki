@@ -113,14 +113,24 @@ Let now plot Basel city map, and as the second step let map the various neighbor
 In order to do so we need to import the following libraries:
 
 `_!conda install -c conda-forge folium=0.5.0 --yes_`
+
 `_import folium_`
+
 `_print('Folium installed and imported!')_`
 
 First of all, we need to identify Basel Latitude and Longitude:
 
 Latitude: 47.55
+
 Longitude: 7.6
 
 ![Basel Map](https://user-images.githubusercontent.com/58824292/71530686-5b281300-28eb-11ea-9b14-e76a476c5d39.JPG)
 
 We need now to map the various neighborhoods using _folium.features.CircleMarker_
+
+![Basel mapped](https://user-images.githubusercontent.com/58824292/71530761-c1149a80-28eb-11ea-9662-9a0b18596347.JPG)
+
+Let now focus on the distribution of income per district, both in tabular and in graphical format.
+
+ 
+ 
