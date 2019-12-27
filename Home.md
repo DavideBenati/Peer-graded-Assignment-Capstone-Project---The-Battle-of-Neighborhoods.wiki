@@ -56,7 +56,9 @@ https://www.statistik.bs.ch/zahlen/tabellen/1-bevoelkerung/bestand-struktur.html
 From this website will be possible to extract and scrumble:
 
 - Name and area of the various districts:
+
 ![Quarters](https://user-images.githubusercontent.com/58824292/71520533-ea6a0200-28bc-11ea-85f3-d6a4efb0f53d.JPG)
+
 - Population data (Local and immigrants):
 
 - Social Welfare quota
@@ -65,7 +67,7 @@ From this website will be possible to extract and scrumble:
 
 - Pizzerias in the area 
 
-It has be decided to use GeoPy: https://geopy.readthedocs.io/ for the Latitude and Longitude extrapolation and correlation with the various neighbourhoods.
+It has been decided to use GeoPy: https://geopy.readthedocs.io/ for the Latitude and Longitude extrapolation and correlation with the various neighbourhoods.
 
 We will also scramble data from Tripadvisor, in order to understand actual Pizzerias distribution and average ranking and price evaluation.
 padvisor.com/Restaurants-g188049-Basel.html
