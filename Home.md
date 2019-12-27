@@ -136,6 +136,8 @@ Let now focus on the distribution of income per district, both in tabular and in
 
 ![Income Per District graph](https://user-images.githubusercontent.com/58824292/71530878-6d568100-28ec-11ea-8608-3c878a3383a2.JPG)
 
+![Total Income per district](https://user-images.githubusercontent.com/58824292/71531369-ae4f9500-28ee-11ea-9b49-d1113993272c.png)
+
 So we can extract the top 10 districs in terms of income.
  ![top10income](https://user-images.githubusercontent.com/58824292/71531040-2ae17400-28ed-11ea-824d-f0d1023b2f76.JPG)
 
@@ -150,6 +152,17 @@ Top 10 ranking is below:
 ![Pop10district](https://user-images.githubusercontent.com/58824292/71531247-16ea4200-28ee-11ea-8f87-51a3855d0318.JPG)
 
 We need now to figure out how is the actual Pizzeria market in Basel.
-In order to do so we are going to scramble data from **TRIPADVISOR**:
+In order to do so, we are going to scramble data from **TRIPADVISOR**. The results are saved in .csv file as per the below image.
+Data Scrambled are:
+
+* Restaurant Name
+* Price [0-5]
+* Evaluation[0-5]
+* Location
+
+From the location, it is possible as well to extrapolate related latitude and longitude.
+
+
+
 
 
