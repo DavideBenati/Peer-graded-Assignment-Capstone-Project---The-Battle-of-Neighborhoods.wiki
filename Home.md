@@ -84,3 +84,12 @@ There is room to open a new Pizzeria in Basel and, if so, where to open it?
 
 ## In this section we discuss and describe any exploratory data analysis that you did, any inferential statistical testing that you performed, if any, and what machine learnings were used and why.
 
+Our main goal is to understand if there is room to open a new pizzeria in Basel.
+
+## Analytic Approach
+Basel is a medium-small city with less than 200,000.00 citizens and 24 neighborhoods. 
+The first step is to better understand the composition of Basel neighborhoods, clustering the various quarters in an exploratory Data Analysis.
+
+## Exploratory Data Analysis
+
+1.  
