@@ -132,5 +132,8 @@ We need now to map the various neighborhoods using _folium.features.CircleMarker
 
 Let now focus on the distribution of income per district, both in tabular and in graphical format.
 
- 
+ ![Income Per District](https://user-images.githubusercontent.com/58824292/71530877-6d568100-28ec-11ea-99a4-75f91d669d62.JPG)
+
+![Income Per District graph](https://user-images.githubusercontent.com/58824292/71530878-6d568100-28ec-11ea-8608-3c878a3383a2.JPG)
+
  
