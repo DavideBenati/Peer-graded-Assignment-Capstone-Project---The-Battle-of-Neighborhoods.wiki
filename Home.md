@@ -138,3 +138,7 @@ Let now focus on the distribution of income per district, both in tabular and in
 
 So we can extract the top 10 districs in terms of income.
  ![top10income](https://user-images.githubusercontent.com/58824292/71531040-2ae17400-28ed-11ea-824d-f0d1023b2f76.JPG)
+
+In the same way we can analyze the population living in each district, segregating locals and immigrants.
+
+
