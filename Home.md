@@ -147,3 +147,4 @@ In the same way, we can analyze the population living in each district, segregat
 
 Top 10 ranking is below:
 
+![Pop10district](https://user-images.githubusercontent.com/58824292/71531247-16ea4200-28ee-11ea-8f87-51a3855d0318.JPG)
