@@ -74,9 +74,11 @@ It has been decided to use GeoPy: https://geopy.readthedocs.io/ for the Latitude
 We will also scramble data from Tripadvisor, in order to understand actual Pizzerias distribution and average ranking and price evaluation.
 https://www.tripadvisor.com/Restaurants-g188049-Basel.html
 
+![Tripadvisor](https://user-images.githubusercontent.com/58824292/71520951-fc4ca480-28be-11ea-8ed1-ff109550c090.JPG)
+
 These data will provide the answer to the following question:
 
-There is a room to open a new Pizzeria in Basel and, if so, where to open it?
+There is room to open a new Pizzeria in Basel and, if so, where to open it?
 
 # METHODOLOGY
 
