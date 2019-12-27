@@ -69,12 +69,12 @@ From this website will be possible to extract and scrumble:
 
 - Pizzerias in the area 
 
-It has been decided to use GeoPy: https://geopy.readthedocs.io/ for the Latitude and Longitude extrapolation and correlation with the various neighbourhoods.
-
 We will also scramble data from Tripadvisor, in order to understand actual Pizzerias distribution and average ranking and price evaluation.
 https://www.tripadvisor.com/Restaurants-g188049-Basel.html
 
 ![Tripadvisor](https://user-images.githubusercontent.com/58824292/71520951-fc4ca480-28be-11ea-8ed1-ff109550c090.JPG)
+
+It has been decided to use GeoPy: https://geopy.readthedocs.io/ for the Latitude and Longitude extrapolation and correlation with the various neighborhoods.
 
 These data will provide the answer to the following question:
 
