@@ -56,7 +56,7 @@ https://www.statistik.bs.ch/zahlen/tabellen/1-bevoelkerung/bestand-struktur.html
 From this website will be possible to extract and scrumble:
 
 - Name and area of the various districts:
-![](Quarters)
+![Quarters](https://user-images.githubusercontent.com/58824292/71520533-ea6a0200-28bc-11ea-85f3-d6a4efb0f53d.JPG)
 - Population data (Local and immigrants):
 
 - Social Welfare quota
