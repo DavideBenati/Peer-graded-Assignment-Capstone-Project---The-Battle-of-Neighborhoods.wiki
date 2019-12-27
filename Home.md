@@ -63,10 +63,9 @@ From this website will be possible to extract and scrumble:
 
 ![Population Dats](https://user-images.githubusercontent.com/58824292/71520850-7c263f00-28be-11ea-85b4-d14fb863f99a.JPG)
 
-- Social Welfare quota
+- Social Welfare quota & Net worth distribution
 
-
-- Net worth distribution
+![Income Per District](https://user-images.githubusercontent.com/58824292/71520880-a677fc80-28be-11ea-8b81-cce1bc869350.JPG)
 
 - Pizzerias in the area 
 
