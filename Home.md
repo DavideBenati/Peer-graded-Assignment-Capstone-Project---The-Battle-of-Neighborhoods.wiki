@@ -160,7 +160,7 @@ Data Scrambled are:
 * Evaluation[0-5]
 * Location
 
-From the location, it is possible as well to extrapolate related latitude and longitude.
+From the location, it is possible as well to extrapolate related latitude and longitude, clustering the restaurants altogether, according to the respective area.
 
 ![TripadvisorMap](https://user-images.githubusercontent.com/58824292/71531590-a3493480-28ef-11ea-9dd3-490a830b9b51.JPG)
 
