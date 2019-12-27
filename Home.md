@@ -162,7 +162,34 @@ Data Scrambled are:
 
 From the location, it is possible as well to extrapolate related latitude and longitude.
 
+![TripadvisorMap](https://user-images.githubusercontent.com/58824292/71531590-a3493480-28ef-11ea-9dd3-490a830b9b51.JPG)
 
+Next stage is to link Pizzerias and neighborhoods, this is possible through the code below:
+
+`from folium import plugins`
+
+`# let's start again with a clean copy of the map of San Francisco`
+`Basel_Map = folium.Map(location=[47.55, 7.6], zoom_start=13)`
+
+`# instantiate a mark cluster object for the incidents in the dataframe`
+`Basel_Pizzerias = plugins.MarkerCluster().add_to(Basel_Map)`
+
+`# loop through the dataframe and add each data point to the mark cluster`
+`for lat, lng, label, in zip(Basel_Pizzeria.Latitude, Basel_Pizzeria.Longitude, Basel_Pizzeria.District):`
+    `folium.Marker(`
+        `location=[lat, lng],`
+        `icon=None,`
+       `popup=label,`
+    `).add_to(Basel_Pizzerias)`
+
+`# display map`
+`Basel_Map`
+
+![Tripadvisor Pizzeria](https://user-images.githubusercontent.com/58824292/71531591-a3493480-28ef-11ea-82ae-17991efb8d08.JPG)
+
+We now have all the data in order to produce some results.
+
+# RESULTS
 
 
 
