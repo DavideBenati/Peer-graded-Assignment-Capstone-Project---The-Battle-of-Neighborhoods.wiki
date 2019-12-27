@@ -97,7 +97,7 @@ The first step is to better understand the composition of Basel neighborhoods, c
 * IncomePerDistrict
 * PopulationPerDistrict
 
-We start exploring data plotting the magnitude of various districts.
+From the first file we start exploring data plotting the magnitude of various districts.
 
 ![District Dimension](https://user-images.githubusercontent.com/58824292/71521704-1c319780-28c2-11ea-8275-1833f3442566.JPG)
 
@@ -106,3 +106,4 @@ To do so we take advantage of geopy library: _!pip install geopy_
 In the below table the result:
 
 ![Latitude Longitude](https://user-images.githubusercontent.com/58824292/71521816-919d6800-28c2-11ea-952d-ae4873b20fc8.JPG)
+
