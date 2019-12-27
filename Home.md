@@ -121,3 +121,6 @@ First of all, we need to identify Basel Latitude and Longitude:
 Latitude: 47.55
 Longitude: 7.6
 
+![Basel Map](https://user-images.githubusercontent.com/58824292/71530686-5b281300-28eb-11ea-9b14-e76a476c5d39.JPG)
+
+We need now to map the various neighborhoods using _folium.features.CircleMarker_
