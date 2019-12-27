@@ -105,4 +105,4 @@ The next step is to link neighborhoods with their Latitude and Longitude.
 To do so we take advantage of geopy library: _!pip install geopy_
 In the below table the result:
 
-
+![Latitude Longitude](https://user-images.githubusercontent.com/58824292/71521816-919d6800-28c2-11ea-952d-ae4873b20fc8.JPG)
