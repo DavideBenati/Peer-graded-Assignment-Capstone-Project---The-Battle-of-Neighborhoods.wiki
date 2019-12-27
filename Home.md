@@ -92,4 +92,9 @@ The first step is to better understand the composition of Basel neighborhoods, c
 
 ## Exploratory Data Analysis
 
-1.  
+1.  From https://www.statistik.bs.ch/zahlen/tabellen/1-bevoelkerung/bestand-struktur.html itis possible to download many different.csv files (data are in german). The most interesting ones are:
+* BaselDistricts
+* IncomePerDistrict
+* PopulationPerDistrict
+
+We start exploring data plotting the magnitude of various districts.
