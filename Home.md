@@ -2,41 +2,41 @@ Welcome to the Peer-graded-Assignment-Capstone-Project---The-Battle-of-Neighborh
 # Peer-graded-Assignment-Capstone-Project---The-Battle-of-Neighborhoods
 Peer-graded Assignment: Capstone Project - The Battle of Neighborhoods
 
-# Week 2 Assignement
+# Week 2 Assignment
 
-In this week, you will continue working on your capstone project.
+This week, you will continue working on your capstone project.
 ---
 
 # INTRODUCTION
 ## Scenario
 
-As italian abroad, a potential customer would like to open a traditional italian pizzeria in Switzerland, more specifically in Basel.
-This is a project that many people already attempted in the past, but only few succeeded.
-Customer is really willing to start his new business, but he is afraid that a simple business plan would not be enough in order to succeed.
+As Italian abroad, a potential customer would like to open a traditional Italian pizzeria in Switzerland, more specifically in Basel.
+This is a project that many people already attempted in the past, but only a few succeeded.
+The customer is really willing to start his new business, but he is afraid that a simple business plan would not be enough in order to succeed.
 Some of the concern of the customers are:
 
 1. How many restaurants are already in Basel
-2. How many of them already offer ethnical food
-3. How many Pizzeria are there in Basel and sorrounding
+2. How many of them already offer ethical food
+3. How many Pizzeria are there in Basel and surrounding
 4. What is the best area where to open eventually
-5. What could bethe expected income of his Pizzeria
+5. What could be the expected income of his Pizzeria
 
-There are also many other questions that customer could have not considered so far, but that an efficient data scientist could propose and include in his analyis. Some examples could be:
+There are also many other questions that customers could have not considered so far, but that an efficient data scientist could propose and include in his analysis. Some examples could be:
 
-1. Criminality in various neighbouroud.
+1. Criminality in various neighborhoods.
 2. Corruption.
 3. Average salaries for staff.
 ...
 
 ## Project
 
-The idea of the project is the creation of a model capable to predict the success of a new Restaurant in a city similar to Basel (midsize european city).
+The idea of the project is the creation of a model capable to predict the success of a new Restaurant in a city similar to Basel (midsize European city).
 
-A high level approach could be:
+A high-level approach could be:
 
-- Customer decides what kind of restaurnat wants to open and what is the target city
+- The customer decides what kind of restaurant wants to open and what is the target city
 - A website like Tripadvisor scrapped for the restaurant list in the selected city
-- Each restaurant is enriched with grographical data
+- Each restaurant is enriched with geographical data
 - The historical crime within a predetermined distance of all venues are obtained
 - A map is presented showing restaurant and crime statistics of the area
 - Areas are also evaluated in term of prestige and number of inhabitants
@@ -97,13 +97,27 @@ The first step is to better understand the composition of Basel neighborhoods, c
 * IncomePerDistrict
 * PopulationPerDistrict
 
-From the first file we start exploring data plotting the magnitude of various districts.
+From the first file, we start exploring data plotting the magnitude of various districts.
 
 ![District Dimension](https://user-images.githubusercontent.com/58824292/71521704-1c319780-28c2-11ea-8275-1833f3442566.JPG)
 
 The next step is to link neighborhoods with their Latitude and Longitude.
-To do so we take advantage of geopy library: _!pip install geopy_
+To do so we take advantage of **geopy library**: _!pip install geopy_.
+
 In the below table the result:
 
 ![Latitude Longitude](https://user-images.githubusercontent.com/58824292/71521816-919d6800-28c2-11ea-952d-ae4873b20fc8.JPG)
+
+Let now plot Basel city map, and as the second step let map the various neighborhoods.
+
+In order to do so we need to import the following libraries:
+
+`_!conda install -c conda-forge folium=0.5.0 --yes_`
+`_import folium_`
+`_print('Folium installed and imported!')_`
+
+First of all, we need to identify Basel Latitude and Longitude:
+
+Latitude: 47.55
+Longitude: 7.6
 
