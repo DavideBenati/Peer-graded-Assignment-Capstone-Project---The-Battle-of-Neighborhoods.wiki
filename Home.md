@@ -214,6 +214,18 @@ Below the result.
 
 The table is already readable by itself, anyway it will be useful highlight the maximum and mim^nimum values for each column.
 
- 
+![maximim](https://user-images.githubusercontent.com/58824292/71546322-11483700-2996-11ea-9df8-07b7ca37790e.JPG)
 
+![minimum](https://user-images.githubusercontent.com/58824292/71546324-11483700-2996-11ea-9b12-d23e07beb69c.JPG)
 
+We can now use the below code in order to extrapolate the best District for each column:
+
+`test = Overall_Basel.set_index('District').select_dtypes('number')`
+
+`test.head()`
+
+`idx = test.idxmax()`
+
+`idx`
+
+Below the result.
