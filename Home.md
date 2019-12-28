@@ -243,3 +243,30 @@ The results are shown below.
 
 ![Results](https://user-images.githubusercontent.com/58824292/71546465-5751ca80-2997-11ea-9bfa-98ffef2b8f95.JPG)
 
+# DISCUSSION
+
+The data clearly show that there is still room for a new Pizzeria in Basel.
+From the data we can state the following:
+
+1. The 47 Pizzerias currently in Basel are considered expansive but with average quality.
+2. Basel is a rich city, where each citizen has an overall average income of 53.000,00 CHF
+3. There are 5 quarters were it seems to e profitable open a new Pizzeria:
+* Bettingen
+* Bruderholz
+* Clara
+* Riehen
+* St. Johann
+
+Among all of them, the one with the best combination of population, average income, other potential competitors in the area is** Bettingen**.
+
+# CONCLUSION
+
+As a matter of fact, this analysis has been performed with limited data and with a very tight timeline.
+Anyway with the data available and with the analysis performed it was possible to:
+
+* Analyze Basel Neighborouds main characteristics 
+* Analyze current Pizzerias location, prices, and ranking
+* Propose the best locations where to open a new pizzeria, according to the data available.
+
+
+
