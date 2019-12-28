@@ -191,5 +191,8 @@ We now have all the data in order to produce some results.
 
 # RESULTS
 
+We now have all the tools to collect useful results. As a matter of fact, we now know the number of Pizzeria, with average price and ranking for each district.
+
+
 
 
