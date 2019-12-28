@@ -229,3 +229,11 @@ We can now use the below code in order to extrapolate the best District for each
 `idx`
 
 Below the result.
+
+![max1](https://user-images.githubusercontent.com/58824292/71546380-8d427f00-2996-11ea-99cf-8a35ca065572.JPG)
+
+Anyway, it seems that there is more than one main parameter that should trigger our decision.
+For this reason, we adapt the code in order to consider more than one parameter. Please refer to the code below.
+
+`test = Overall_Basel.set_index(['District','Citizens/Pizzeria','Summe']).select_dtypes('number')`
+
