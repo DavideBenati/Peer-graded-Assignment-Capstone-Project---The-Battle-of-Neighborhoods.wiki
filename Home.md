@@ -210,6 +210,9 @@ It is useful as well adding a new column, showing how the ratio between citizens
 
 Below the result.
 
+![complete](https://user-images.githubusercontent.com/58824292/71546299-c2020680-2995-11ea-9156-15c7a3d12a2a.JPG)
+
+The table is already readable by itself, anyway it will be useful highlight the maximum and mim^nimum values for each column.
 
  
 
