@@ -197,6 +197,20 @@ We now have all the tools to collect useful results. As a matter of fact, we now
 
 We can also plot the result for better visibility.
 
+![plot](https://user-images.githubusercontent.com/58824292/71546249-51f38080-2995-11ea-9ae2-12b7660c5105.JPG)
+
+We can now put together all data in the same dataframe, listing in the same row all data related to the same district.
+It is useful as well adding a new column, showing how the ratio between citizens and pizzerias in each district.
+
+`Citizens_Pizzeria = Overall_Basel.Total / Overall_Basel['Pizzeria number']`
+
+`Overall_Basel['Citizens/Pizzeria'] = Citizens_Pizzeria`
+
+`Overall_Basel`
+
+Below the result.
+
+
  
 
 
