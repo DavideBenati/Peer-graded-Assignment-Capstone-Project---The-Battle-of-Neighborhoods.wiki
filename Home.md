@@ -241,4 +241,5 @@ For this reason, we adapt the code in order to consider more than one parameter.
 
 The results are shown below.
 
+![Results](https://user-images.githubusercontent.com/58824292/71546465-5751ca80-2997-11ea-9bfa-98ffef2b8f95.JPG)
 
