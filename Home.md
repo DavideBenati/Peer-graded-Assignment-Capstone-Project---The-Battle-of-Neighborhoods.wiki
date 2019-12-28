@@ -193,6 +193,10 @@ We now have all the data in order to produce some results.
 
 We now have all the tools to collect useful results. As a matter of fact, we now know the number of Pizzeria, with average price and ranking for each district.
 
+![Pizzavaluerank](https://user-images.githubusercontent.com/58824292/71546228-1b1d6a80-2995-11ea-9d13-fa1ddd200cd7.JPG)
 
+We can also plot the result for better visibility.
+
+ 
 
 
