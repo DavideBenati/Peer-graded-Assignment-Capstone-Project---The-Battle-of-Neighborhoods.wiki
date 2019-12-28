@@ -237,3 +237,8 @@ For this reason, we adapt the code in order to consider more than one parameter.
 
 `test = Overall_Basel.set_index(['District','Citizens/Pizzeria','Summe']).select_dtypes('number')`
 
+![sample](https://user-images.githubusercontent.com/58824292/71546444-2a051c80-2997-11ea-8eb1-15364cf16326.JPG)
+
+The results are shown below.
+
+
