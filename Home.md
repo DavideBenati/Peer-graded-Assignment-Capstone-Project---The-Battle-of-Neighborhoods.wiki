@@ -257,7 +257,7 @@ From the data we can state the following:
 * Riehen
 * St. Johann
 
-Among all of them, the one with the best combination of population, average income, other potential competitors in the area is ** Bettingen**.
+Among all of them, the one with the best combination of population, average income, other potential competitors in the area is **Bettingen**.
 
 # CONCLUSION
 
